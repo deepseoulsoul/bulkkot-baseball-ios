@@ -1,0 +1,649 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1A581A88EBBCF706D071A59F /* Cards in Resources */ = {isa = PBXBuildFile; fileRef = CAC65EB2B4D3025B2DD0E357 /* Cards */; };
+		3C601A472E9491920011B77F /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 3C601A462E9491920011B77F /* GoogleSignIn */; };
+		3C601A492E9491920011B77F /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3C601A482E9491920011B77F /* GoogleSignInSwift */; };
+		3CC39FC72E960C95006B4CD4 /* GoogleService-Info (1).plist in Resources */ = {isa = PBXBuildFile; fileRef = 3CC39FC62E960C95006B4CD4 /* GoogleService-Info (1).plist */; };
+		3CC39FCA2E960D34006B4CD4 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 3CC39FC92E960D34006B4CD4 /* FirebaseAnalytics */; };
+		3CC39FCC2E960D34006B4CD4 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 3CC39FCB2E960D34006B4CD4 /* FirebaseMessaging */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3C8B3A4B2E90B72100C2BDEA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3C8B3A322E90B71F00C2BDEA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3C8B3A392E90B71F00C2BDEA;
+			remoteInfo = b2w;
+		};
+		3C8B3A552E90B72100C2BDEA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3C8B3A322E90B71F00C2BDEA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3C8B3A392E90B71F00C2BDEA;
+			remoteInfo = b2w;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3C8B3A3A2E90B71F00C2BDEA /* b2w.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = b2w.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C8B3A4A2E90B72100C2BDEA /* b2wTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = b2wTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C8B3A542E90B72100C2BDEA /* b2wUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = b2wUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3CC39FC62E960C95006B4CD4 /* GoogleService-Info (1).plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info (1).plist"; sourceTree = "<group>"; };
+		CAC65EB2B4D3025B2DD0E357 /* Cards */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; name = Cards; path = b2w/Cards; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3C9CE1F72E94912C0017AA75 /* Exceptions for "b2w" folder in "b2w" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 3C8B3A392E90B71F00C2BDEA /* b2w */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3C8B3A3C2E90B71F00C2BDEA /* b2w */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3C9CE1F72E94912C0017AA75 /* Exceptions for "b2w" folder in "b2w" target */,
+			);
+			path = b2w;
+			sourceTree = "<group>";
+		};
+		3C8B3A4D2E90B72100C2BDEA /* b2wTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = b2wTests;
+			sourceTree = "<group>";
+		};
+		3C8B3A572E90B72100C2BDEA /* b2wUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = b2wUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3C8B3A372E90B71F00C2BDEA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CC39FCC2E960D34006B4CD4 /* FirebaseMessaging in Frameworks */,
+				3C601A472E9491920011B77F /* GoogleSignIn in Frameworks */,
+				3C601A492E9491920011B77F /* GoogleSignInSwift in Frameworks */,
+				3CC39FCA2E960D34006B4CD4 /* FirebaseAnalytics in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A472E90B72100C2BDEA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A512E90B72100C2BDEA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3C8B3A312E90B71F00C2BDEA = {
+			isa = PBXGroup;
+			children = (
+				3CC39FC62E960C95006B4CD4 /* GoogleService-Info (1).plist */,
+				3C8B3A3C2E90B71F00C2BDEA /* b2w */,
+				3C8B3A4D2E90B72100C2BDEA /* b2wTests */,
+				3C8B3A572E90B72100C2BDEA /* b2wUITests */,
+				3C8B3A3B2E90B71F00C2BDEA /* Products */,
+				CAC65EB2B4D3025B2DD0E357 /* Cards */,
+			);
+			sourceTree = "<group>";
+		};
+		3C8B3A3B2E90B71F00C2BDEA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3C8B3A3A2E90B71F00C2BDEA /* b2w.app */,
+				3C8B3A4A2E90B72100C2BDEA /* b2wTests.xctest */,
+				3C8B3A542E90B72100C2BDEA /* b2wUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3C8B3A392E90B71F00C2BDEA /* b2w */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C8B3A5E2E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2w" */;
+			buildPhases = (
+				3C8B3A362E90B71F00C2BDEA /* Sources */,
+				3C8B3A372E90B71F00C2BDEA /* Frameworks */,
+				3C8B3A382E90B71F00C2BDEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3C8B3A3C2E90B71F00C2BDEA /* b2w */,
+			);
+			name = b2w;
+			packageProductDependencies = (
+				3C601A462E9491920011B77F /* GoogleSignIn */,
+				3C601A482E9491920011B77F /* GoogleSignInSwift */,
+				3CC39FC92E960D34006B4CD4 /* FirebaseAnalytics */,
+				3CC39FCB2E960D34006B4CD4 /* FirebaseMessaging */,
+			);
+			productName = b2w;
+			productReference = 3C8B3A3A2E90B71F00C2BDEA /* b2w.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3C8B3A492E90B72100C2BDEA /* b2wTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C8B3A612E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2wTests" */;
+			buildPhases = (
+				3C8B3A462E90B72100C2BDEA /* Sources */,
+				3C8B3A472E90B72100C2BDEA /* Frameworks */,
+				3C8B3A482E90B72100C2BDEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3C8B3A4C2E90B72100C2BDEA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3C8B3A4D2E90B72100C2BDEA /* b2wTests */,
+			);
+			name = b2wTests;
+			productName = b2wTests;
+			productReference = 3C8B3A4A2E90B72100C2BDEA /* b2wTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3C8B3A532E90B72100C2BDEA /* b2wUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C8B3A642E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2wUITests" */;
+			buildPhases = (
+				3C8B3A502E90B72100C2BDEA /* Sources */,
+				3C8B3A512E90B72100C2BDEA /* Frameworks */,
+				3C8B3A522E90B72100C2BDEA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3C8B3A562E90B72100C2BDEA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3C8B3A572E90B72100C2BDEA /* b2wUITests */,
+			);
+			name = b2wUITests;
+			productName = b2wUITests;
+			productReference = 3C8B3A542E90B72100C2BDEA /* b2wUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3C8B3A322E90B71F00C2BDEA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					3C8B3A392E90B71F00C2BDEA = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					3C8B3A492E90B72100C2BDEA = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 3C8B3A392E90B71F00C2BDEA;
+					};
+					3C8B3A532E90B72100C2BDEA = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 3C8B3A392E90B71F00C2BDEA;
+					};
+				};
+			};
+			buildConfigurationList = 3C8B3A352E90B71F00C2BDEA /* Build configuration list for PBXProject "b2w" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3C8B3A312E90B71F00C2BDEA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3C601A452E9491920011B77F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				3CC39FC82E960D34006B4CD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3C8B3A3B2E90B71F00C2BDEA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3C8B3A392E90B71F00C2BDEA /* b2w */,
+				3C8B3A492E90B72100C2BDEA /* b2wTests */,
+				3C8B3A532E90B72100C2BDEA /* b2wUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3C8B3A382E90B71F00C2BDEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3CC39FC72E960C95006B4CD4 /* GoogleService-Info (1).plist in Resources */,
+				1A581A88EBBCF706D071A59F /* Cards in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A482E90B72100C2BDEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A522E90B72100C2BDEA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3C8B3A362E90B71F00C2BDEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A462E90B72100C2BDEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C8B3A502E90B72100C2BDEA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3C8B3A4C2E90B72100C2BDEA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3C8B3A392E90B71F00C2BDEA /* b2w */;
+			targetProxy = 3C8B3A4B2E90B72100C2BDEA /* PBXContainerItemProxy */;
+		};
+		3C8B3A562E90B72100C2BDEA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3C8B3A392E90B71F00C2BDEA /* b2w */;
+			targetProxy = 3C8B3A552E90B72100C2BDEA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3C8B3A5C2E90B72100C2BDEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3C8B3A5D2E90B72100C2BDEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3C8B3A5F2E90B72100C2BDEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = b2w/b2w.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "\"b2w/Preview Content\"";
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				INFOPLIST_FILE = b2w/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "불꽃야구 Fans";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2w;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3C8B3A602E90B72100C2BDEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = b2w/b2w.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_ASSET_PATHS = "\"b2w/Preview Content\"";
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				INFOPLIST_FILE = b2w/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "불꽃야구 Fans";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2w;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		3C8B3A622E90B72100C2BDEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2wTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/b2w.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/b2w";
+			};
+			name = Debug;
+		};
+		3C8B3A632E90B72100C2BDEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2wTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/b2w.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/b2w";
+			};
+			name = Release;
+		};
+		3C8B3A652E90B72100C2BDEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2wUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = b2w;
+			};
+			name = Debug;
+		};
+		3C8B3A662E90B72100C2BDEA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 3;
+				DEVELOPMENT_TEAM = 7VM5VKXMK6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = b2w/b2w/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = lowr.xyz.b2wUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = b2w;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C8B3A352E90B71F00C2BDEA /* Build configuration list for PBXProject "b2w" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C8B3A5C2E90B72100C2BDEA /* Debug */,
+				3C8B3A5D2E90B72100C2BDEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3C8B3A5E2E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2w" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C8B3A5F2E90B72100C2BDEA /* Debug */,
+				3C8B3A602E90B72100C2BDEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3C8B3A612E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2wTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C8B3A622E90B72100C2BDEA /* Debug */,
+				3C8B3A632E90B72100C2BDEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3C8B3A642E90B72100C2BDEA /* Build configuration list for PBXNativeTarget "b2wUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C8B3A652E90B72100C2BDEA /* Debug */,
+				3C8B3A662E90B72100C2BDEA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3C601A452E9491920011B77F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		3CC39FC82E960D34006B4CD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3C601A462E9491920011B77F /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3C601A452E9491920011B77F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		3C601A482E9491920011B77F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3C601A452E9491920011B77F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		3CC39FC92E960D34006B4CD4 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3CC39FC82E960D34006B4CD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		3CC39FCB2E960D34006B4CD4 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3CC39FC82E960D34006B4CD4 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 3C8B3A322E90B71F00C2BDEA /* Project object */;
+}
